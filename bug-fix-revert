@@ -1,0 +1,20 @@
+$ curl -H "Authorization: token GITHUB_TOKEN" https://api.github.com/repos/user/mcino-Introduction-to-Git-and-GitHub/pulls/1
+
+{
+  "url": "https://api.github.com/repos/user/mcino-Introduction-to-Git-and-GitHub/pulls/1",
+  "id": 1122334455,
+  "html_url": "https://github.com/user/mcino-Introduction-to-Git-and-GitHub/pull/1",
+  "state": "open",
+  "title": "Fix typo in README",
+  "user": {
+    "login": "user"
+  },
+  "head": {
+    "label": "user:bug-fix-typo",
+    "ref": "bug-fix-typo"
+  },
+  "base": {
+    "label": "user:main",
+    "ref": "main"
+  }
+}

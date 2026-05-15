@@ -1,0 +1,175 @@
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definisi.
+
+      "Lisensi" berarti syarat dan ketentuan untuk penggunaan, reproduksi,
+      dan distribusi sebagaimana ditentukan oleh Bagian 1 sampai 9 dari dokumen ini.
+
+      "Pemberi Lisensi" berarti pemilik hak cipta atau entitas yang diberi wewenang
+      oleh pemilik hak cipta yang memberikan Lisensi.
+
+      "Entitas Hukum" berarti gabungan dari entitas yang bertindak dan semua
+      entitas lain yang mengendalikan, dikendalikan oleh, atau berada di bawah
+      kendali bersama dengan entitas tersebut. Untuk tujuan definisi ini,
+      "kendali" berarti (i) kekuasaan, langsung atau tidak langsung, untuk
+      menyebabkan arahan atau manajemen entitas tersebut, baik melalui kontrak
+      atau sebaliknya, atau (ii) kepemilikan lima puluh persen (50%) atau lebih
+      dari saham yang beredar, atau (iii) kepemilikan manfaat dari entitas tersebut.
+
+      "Anda" (atau "Milik Anda") berarti individu atau Entitas Hukum yang
+      menggunakan izin yang diberikan oleh Lisensi ini.
+
+      Bentuk "Sumber" berarti bentuk yang disukai untuk melakukan modifikasi,
+      termasuk namun tidak terbatas pada kode sumber perangkat lunak, sumber
+      dokumentasi, dan file konfigurasi.
+
+      Bentuk "Objek" berarti bentuk apa pun yang dihasilkan dari transformasi
+      mekanis atau terjemahan dari bentuk Sumber, termasuk namun tidak terbatas
+      pada kode objek yang dikompilasi, dokumentasi yang dihasilkan, dan
+      konversi ke jenis media lainnya.
+
+      "Karya" berarti karya kepengaruhan, baik dalam bentuk Sumber atau Objek,
+      yang disediakan di bawah Lisensi, sebagaimana ditunjukkan oleh pemberitahuan
+      hak cipta yang disertakan dalam atau dilampirkan pada karya (contoh
+      diberikan dalam Lampiran di bawah).
+
+      "Karya Turunan" berarti karya apa pun, baik dalam bentuk Sumber atau Objek,
+      yang didasarkan pada (atau diturunkan dari) Karya dan untuk itu revisi
+      editorial, anotasi, elaborasi, atau modifikasi lainnya mewakili, secara
+      keseluruhan, karya asli kepengaruhan. Untuk tujuan Lisensi ini, Karya
+      Turunan tidak boleh mencakup karya yang tetap terpisah dari, atau hanya
+      menautkan (atau mengikat dengan nama) ke antarmuka dari, Karya dan Karya
+      Turunannya.
+
+      "Kontribusi" berarti setiap karya kepengaruhan, termasuk versi asli Karya
+      dan setiap modifikasi atau penambahan pada Karya tersebut atau Karya
+      Turunannya, yang sengaja diajukan kepada Pemberi Lisensi untuk dimasukkan
+      dalam Karya oleh pemilik hak cipta atau oleh individu atau Entitas Hukum
+      yang diberi wewenang untuk mengajukan atas nama pemilik hak cipta. Untuk
+      tujuan definisi ini, "diajukan" berarti segala bentuk komunikasi elektronik,
+      lisan, atau tertulis yang dikirimkan kepada Pemberi Lisensi atau perwakilannya,
+      termasuk namun tidak terbatas pada komunikasi pada daftar email elektronik,
+      sistem kontrol kode sumber, dan sistem pelacakan masalah yang dikelola oleh,
+      atau atas nama, Pemberi Lisensi untuk tujuan mendiskusikan dan meningkatkan
+      Karya, tetapi tidak termasuk komunikasi yang secara mencolok ditandai atau
+      ditetapkan secara tertulis oleh pemilik hak cipta sebagai "Bukan Kontribusi."
+
+      "Kontributor" berarti Pemberi Lisensi dan setiap individu atau Entitas Hukum
+      atas nama siapa Kontribusi telah diterima oleh Pemberi Lisensi dan selanjutnya
+      dimasukkan ke dalam Karya.
+
+   2. Pemberian Lisensi Hak Cipta. Tunduk pada syarat dan ketentuan Lisensi ini,
+      setiap Kontributor dengan ini memberikan kepada Anda lisensi hak cipta yang
+      berlaku selamanya, di seluruh dunia, tidak eksklusif, tanpa biaya, bebas
+      royalti, tidak dapat ditarik kembali untuk mereproduksi, menyiapkan Karya
+      Turunan dari, menampilkan secara publik, mempertunjukkan secara publik,
+      mensublisensikan, dan mendistribusikan Karya dan Karya Turunan tersebut
+      dalam bentuk Sumber atau Objek.
+
+   3. Pemberian Lisensi Paten. Tunduk pada syarat dan ketentuan Lisensi ini,
+      setiap Kontributor dengan ini memberikan kepada Anda lisensi paten yang
+      berlaku selamanya, di seluruh dunia, tidak eksklusif, tanpa biaya, bebas
+      royalti, tidak dapat ditarik kembali (kecuali sebagaimana dinyatakan dalam
+      bagian ini) untuk membuat, telah membuat, menggunakan, menawarkan untuk
+      menjual, menjual, mengimpor, dan mentransfer Karya, di mana lisensi tersebut
+      hanya berlaku untuk klaim paten yang dapat dilisensikan oleh Kontributor
+      tersebut yang tentu saja dilanggar oleh Kontribusi mereka sendiri atau
+      oleh kombinasi Kontribusi mereka dengan Karya tempat Kontribusi tersebut
+      diajukan. Jika Anda memulai litigasi paten terhadap entitas mana pun (termasuk
+      klaim silang atau klaim balik dalam gugatan) yang menyatakan bahwa Karya
+      atau Kontribusi yang dimasukkan dalam Karya merupakan pelanggaran paten
+      langsung atau kontribusi, maka lisensi paten apa pun yang diberikan kepada
+      Anda di bawah Lisensi ini untuk Karya tersebut akan berakhir pada tanggal
+      litigasi tersebut diajukan.
+
+   4. Redistribusi. Anda dapat mereproduksi dan mendistribusikan salinan Karya
+      atau Karya Turunannya dalam media apa pun, dengan atau tanpa modifikasi,
+      dan dalam bentuk Sumber atau Objek, asalkan Anda memenuhi ketentuan berikut:
+
+      (a) Anda harus memberikan salinan Lisensi ini kepada penerima Karya atau
+          Karya Turunan lainnya; dan
+
+      (b) Anda harus menyebabkan file yang dimodifikasi membawa pemberitahuan
+          yang menonjol yang menyatakan bahwa Anda mengubah file tersebut; dan
+
+      (c) Anda harus menyimpan, dalam bentuk Sumber dari setiap Karya Turunan
+          yang Anda distribusikan, semua pemberitahuan hak cipta, paten, merek
+          dagang, dan atribusi dari bentuk Sumber Karya, tidak termasuk
+          pemberitahuan yang tidak berkaitan dengan bagian mana pun dari Karya
+          Turunan; dan
+
+      (d) Jika Karya menyertakan file teks "NOTICE" sebagai bagian dari
+          distribusinya, maka setiap Karya Turunan yang Anda distribusikan harus
+          menyertakan salinan yang dapat dibaca dari pemberitahuan atribusi yang
+          terkandung dalam file NOTICE tersebut, tidak termasuk pemberitahuan
+          yang tidak berkaitan dengan bagian mana pun dari Karya Turunan, di
+          setidaknya salah satu tempat berikut: dalam file teks NOTICE yang
+          didistribusikan sebagai bagian dari Karya Turunan; dalam bentuk Sumber
+          atau dokumentasi, jika disediakan bersama dengan Karya Turunan; atau,
+          dalam tampilan yang dihasilkan oleh Karya Turunan, jika dan di mana
+          pemberitahuan pihak ketiga tersebut biasanya muncul. Isi file NOTICE
+          hanya untuk tujuan informasi dan tidak memodifikasi Lisensi. Anda dapat
+          menambahkan pemberitahuan atribusi Anda sendiri dalam Karya Turunan yang
+          Anda distribusikan, baik sebagai tambahan atau sebagai lampiran pada
+          teks NOTICE dari Karya, asalkan pemberitahuan atribusi tambahan tersebut
+          tidak dapat ditafsirkan sebagai memodifikasi Lisensi.
+
+      Anda dapat menambahkan pernyataan hak cipta Anda sendiri pada modifikasi
+      Anda dan dapat memberikan syarat dan ketentuan lisensi tambahan atau berbeda
+      untuk penggunaan, reproduksi, atau distribusi modifikasi Anda, atau untuk
+      setiap Karya Turunan tersebut secara keseluruhan, asalkan penggunaan,
+      reproduksi, dan distribusi Karya oleh Anda memenuhi ketentuan yang
+      dinyatakan dalam Lisensi ini.
+
+   5. Pengajuan Kontribusi. Kecuali Anda secara eksplisit menyatakan sebaliknya,
+      setiap Kontribusi yang sengaja diajukan untuk dimasukkan dalam Karya oleh
+      Anda kepada Pemberi Lisensi akan berada di bawah syarat dan ketentuan
+      Lisensi ini, tanpa syarat atau ketentuan tambahan apa pun. Terlepas dari
+      hal di atas, tidak ada di sini yang akan menggantikan atau memodifikasi
+      syarat-syarat dari setiap perjanjian lisensi terpisah yang mungkin telah
+      Anda laksanakan dengan Pemberi Lisensi mengenai Kontribusi tersebut.
+
+   6. Merek Dagang. Lisensi ini tidak memberikan izin untuk menggunakan nama
+      dagang, merek dagang, merek layanan, atau nama produk dari Pemberi Lisensi,
+      kecuali sebagaimana diperlukan untuk penggunaan yang wajar dan lazim dalam
+      mendeskripsikan asal Karya dan mereproduksi isi file NOTICE.
+
+   7. Penafian Jaminan. Kecuali diwajibkan oleh hukum yang berlaku atau disetujui
+      secara tertulis, Pemberi Lisensi menyediakan Karya (dan setiap Kontributor
+      menyediakan Kontribusinya) atas dasar "APA ADANYA", TANPA JAMINAN ATAU
+      KETENTUAN APA PUN, baik tersurat maupun tersirat, termasuk, namun tidak
+      terbatas pada, jaminan atau ketentuan apa pun mengenai JUDUL, NON-PELANGGARAN,
+      KELAYAKAN JUAL, atau KESESUAIAN UNTUK TUJUAN TERTENTU. Anda bertanggung
+      jawab sepenuhnya untuk menentukan kesesuaian penggunaan atau redistribusi
+      Karya dan menanggung risiko apa pun yang terkait dengan pelaksanaan izin
+      di bawah Lisensi ini.
+
+   8. Pembatasan Tanggung Jawab. Dalam keadaan apa pun dan di bawah teori hukum
+      apa pun, baik dalam gugatan (termasuk kelalaian), kontrak, atau lainnya,
+      kecuali diwajibkan oleh hukum yang berlaku (seperti tindakan yang disengaja
+      dan sangat lalai) atau disetujui secara tertulis, Kontributor mana pun tidak
+      akan bertanggung jawab kepada Anda atas kerugian, termasuk kerugian langsung,
+      tidak langsung, khusus, insidental, atau konsekuensial dari karakter apa pun
+      yang timbul sebagai akibat dari Lisensi ini atau dari penggunaan atau
+      ketidakmampuan untuk menggunakan Karya (termasuk namun tidak terbatas pada
+      kerugian karena hilangnya niat baik, penghentian kerja, kegagalan atau
+      kerusakan komputer, atau setiap dan semua kerugian atau kerusakan komersial
+      lainnya), bahkan jika Kontributor tersebut telah diberitahu tentang
+      kemungkinan kerusakan tersebut.
+
+   9. Menerima Jaminan atau Tanggung Jawab Tambahan. Saat mendistribusikan Karya
+      atau Karya Turunannya, Anda dapat memilih untuk menawarkan, dan membebankan
+      biaya untuk, penerimaan dukungan, jaminan, ganti rugi, atau kewajiban
+      tanggung jawab lainnya dan/atau hak yang sesuai dengan Lisensi ini. Namun,
+      dalam menerima kewajiban tersebut, Anda hanya dapat bertindak atas nama
+      Anda sendiri dan atas tanggung jawab Anda sendiri, bukan atas nama
+      Kontributor lainnya, dan hanya jika Anda setuju untuk mengganti kerugian,
+      membela, dan membebaskan setiap Kontributor dari tanggung jawab apa pun yang
+      timbul oleh, atau klaim yang diajukan terhadap, Kontributor tersebut karena
+      Anda menerima jaminan atau tanggung jawab tambahan tersebut.
+
+   AKHIR DARI SYARAT DAN KETENTUAN
